@@ -1,6 +1,12 @@
 //print student details in java
 import java.util.Scanner;
 class Student{
+	public class Student {
+    public static void main(String[] args) {
+        System.out.println("Hello from Student class!");
+    }
+}
+
     void getDetails(){
         Scanner sc = new Scanner(System.in);
         System.out.println("***Input the asked details***");
